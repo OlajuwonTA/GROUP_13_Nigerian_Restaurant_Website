@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore Nigerian meals, place a demo order and reserve a table with Group 13."
+    />
+    <title>GROUP 13 | Nigerian Restaurant</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home"
+        ><span class="brand-mark">G13</span><span>GROUP 13</span></a
+      >
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+      <nav class="navigation" id="navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Our Menu</a>
+        <a href="#reservation">Reservation</a>
+        <a href="#contact">Contact</a>
+        <button class="cart-nav" id="openCart">
+          My Order <span id="cartCount">0</span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="eyebrow">FRESHLY PREPARED · MADE WITH CARE</p>
+          <h1>Good food.<br /><span>Great moments.</span></h1>
+          <p class="hero-copy">
+            Discover delicious meals made with fresh ingredients. Your next
+            favourite dish is waiting.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#menu">Explore our menu</a>
+            <a class="button button-outline" href="#reservation"
+              >Book a table</a
+            >
+          </div>
+        </div>
+        <div class="hero-note"><span>✦</span> A taste worth sharing</div>
+      </section>
+
+      <section class="intro section" id="about">
+        <div
+          class="intro-image"
+          role="img"
+          aria-label="A selection of Nigerian dishes"
+        ></div>
+        <div class="intro-copy">
+          <p class="eyebrow">WELCOME TO GROUP 13</p>
+          <h2>More than a meal,<br />it's an experience.</h2>
+          <p>
+            We believe good food brings people together. Our menu celebrates
+            satisfying favourites and tasty local dishes, prepared to make every
+            visit special.
+          </p>
+          <a class="text-link" href="#menu">Discover our menu <span>→</span></a>
+        </div>
+      </section>
+
+      <section class="menu-section section" id="menu">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">MADE FRESH FOR YOU</p>
+            <h2>Explore our menu</h2>
+          </div>
+          <p>Choose your favourites and add them to your order.</p>
+        </div>
+        <div class="category-tabs" id="categoryTabs">
+          <button class="category-tab active" data-category="All">All</button>
+          <button class="category-tab" data-category="Rice">Rice</button>
+          <button class="category-tab" data-category="Swallow">Swallow</button>
+          <button class="category-tab" data-category="Grills">Grills</button>
+          <button class="category-tab" data-category="Local Meals">
+            Local meals
+          </button>
+          <button class="category-tab" data-category="Drinks">Drinks</button>
+        </div>
+        <div class="menu-grid" id="menuGrid"></div>
+      </section>
+
+      <section class="reservation-section section" id="reservation">
+        <div class="reservation-copy">
+          <p class="eyebrow">MAKE IT A DATE</p>
+          <h2>Your table<br />is waiting.</h2>
+          <p>
+            Planning a meal with friends or family? Send us a reservation
+            request.
+          </p>
+          <p class="reservation-detail">
+            ✦ Friendly service · Fresh meals · Good company
+          </p>
+        </div>
+        <form class="reservation-form" id="reservationForm">
+          <h3>Reserve a table</h3>
+          <label
+            >Full name<input
+              name="name"
+              type="text"
+              placeholder="Your name"
+              required
+          /></label>
+          <div class="form-row">
+            <label
+              >Email address<input
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                required
+            /></label>
+            <label
+              >Phone number<input
+                name="phone"
+                type="tel"
+                placeholder="080..."
+                required
+            /></label>
+          </div>
+          <div class="form-row">
+            <label>Date<input name="date" type="date" required /></label>
+            <label
+              >Guests<select name="guests" required>
+                <option value="">Select</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+                <option>6+</option>
+              </select></label
+            >
+          </div>
+          <button class="button button-primary full-width" type="submit">
+            Send reservation request
+          </button>
+          <p class="form-note">
+            Demo only: this form does not send a real booking.
+          </p>
+        </form>
+      </section>
+
+      <section class="contact-section section" id="contact">
+        <div>
+          <p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
+          <h2>Come say hello.</h2>
+        </div>
+        <div class="contact-grid">
+          <div>
+            <span>VISIT US</span>
+            <p>Iragbiji, Osun State, Nigeria</p>
+          </div>
+          <div>
+            <span>CALL US</span>
+            <p>+234 800 000 0000</p>
+          </div>
+          <div>
+            <span>OPENING HOURS</span>
+            <p>Monday – Sunday<br />9:00 AM – 10:00 PM</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#home"
+        ><span class="brand-mark">G13</span><span>GROUP 13</span></a
+      >
+      <p>Good food. Great moments.</p>
+      <small
+        >© <span id="year"></span> GROUP 13. CSC 215 project prototype.</small
+      >
+    </footer>
+
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+    <aside
+      class="cart-panel"
+      id="cartPanel"
+      aria-label="Your order"
+      aria-hidden="true"
+    >
+      <div class="cart-heading">
+        <div>
+          <p class="eyebrow">YOUR SELECTION</p>
+          <h2>My order</h2>
+        </div>
+        <button class="close-cart" id="closeCart" aria-label="Close cart">
+          ×
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <p class="empty-cart">Your cart is empty. Add something delicious!</p>
+      </div>
+      <div class="cart-bottom">
+        <div class="cart-total">
+          <span>Subtotal</span><strong id="cartSubtotal">₦0</strong>
+        </div>
+        <button class="button button-primary full-width" id="checkoutButton">
+          Continue to checkout
+        </button>
+        <p class="form-note">
+          Demo checkout only. No payment will be collected.
+        </p>
+      </div>
+    </aside>
+
+    <dialog class="checkout-dialog" id="checkoutDialog">
+      <form id="checkoutForm" method="dialog">
+        <button
+          class="dialog-close"
+          type="button"
+          id="closeCheckout"
+          aria-label="Close"
+        >
+          ×
+        </button>
+        <p class="eyebrow">ALMOST THERE</p>
+        <h2>Checkout</h2>
+        <p class="checkout-total">
+          Order subtotal: <strong id="checkoutTotal">₦0</strong>
+        </p>
+        <label
+          >Full name<input name="name" required placeholder="Your name"
+        /></label>
+        <label
+          >Phone number<input
+            name="phone"
+            type="tel"
+            required
+            placeholder="080..."
+        /></label>
+        <label
+          >Delivery address<textarea
+            name="address"
+            rows="3"
+            required
+            placeholder="Enter your address"
+          ></textarea>
+        </label>
+        <button class="button button-primary full-width" type="submit">
+          Place demo order
+        </button>
+        <p class="form-note">
+          This is a student project demonstration, not a live ordering service.
+        </p>
+      </form>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
