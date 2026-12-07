@@ -108,48 +108,32 @@
         </div>
         <form class="reservation-form" id="reservationForm">
           <h3>Reserve a table</h3>
-          <label
-            >Full name<input
-              name="name"
-              type="text"
-              placeholder="Your name"
-              required
-          /></label>
-          <div class="form-row">
-            <label
-              >Email address<input
-                name="email"
-                type="email"
-                placeholder="you@example.com"
-                required
-            /></label>
-            <label
-              >Phone number<input
-                name="phone"
-                type="tel"
-                placeholder="080..."
-                required
-            /></label>
-          </div>
-          <div class="form-row">
-            <label>Date<input name="date" type="date" required /></label>
-            <label
-              >Guests<select name="guests" required>
-                <option value="">Select</option>
-                <option>1</option>
-                <option>2</option>
-                <option>3</option>
-                <option>4</option>
-                <option>5</option>
-                <option>6+</option>
-              </select></label
-            >
-          </div>
+
+          <label>
+            Preferred date
+            <input name="date" type="date" required />
+          </label>
+
+          <label>
+            Number of guests
+            <select name="guests" required>
+              <option value="">Select guests</option>
+              <option value="1">1 guest</option>
+              <option value="2">2 guests</option>
+              <option value="3">3 guests</option>
+              <option value="4">4 guests</option>
+              <option value="5">5 guests</option>
+              <option value="6+">6 or more guests</option>
+            </select>
+          </label>
+
           <button class="button button-primary full-width" type="submit">
-            Send reservation request
+            Submit demo reservation
           </button>
+
           <p class="form-note">
-            Demo only: this form does not send a real booking.
+            Student project demonstration only. No personal information is
+            collected and no real booking is made.
           </p>
         </form>
       </section>
@@ -228,34 +212,25 @@
         >
           ×
         </button>
+
         <p class="eyebrow">ALMOST THERE</p>
         <h2>Checkout</h2>
+
         <p class="checkout-total">
           Order subtotal: <strong id="checkoutTotal">₦0</strong>
         </p>
-        <label
-          >Full name<input name="name" required placeholder="Your name"
-        /></label>
-        <label
-          >Phone number<input
-            name="phone"
-            type="tel"
-            required
-            placeholder="080..."
-        /></label>
-        <label
-          >Delivery address<textarea
-            name="address"
-            rows="3"
-            required
-            placeholder="Enter your address"
-          ></textarea>
-        </label>
+
+        <p>
+          This is a demonstration checkout for the Group 13 CSC 215 project. No
+          personal information or payment details are required.
+        </p>
+
         <button class="button button-primary full-width" type="submit">
-          Place demo order
+          Complete demo order
         </button>
+
         <p class="form-note">
-          This is a student project demonstration, not a live ordering service.
+          Demo only. No real order or payment will be processed.
         </p>
       </form>
     </dialog>
